@@ -1,7 +1,7 @@
 {
   "flood": {
-    "version": "4.16.4",
-    "url": "https://github.com/jesec/flood/archive/b60fa7f1bc69f63060ec031fda341dcae3ac9859.tar.gz",
-    "sha256": "f0c6caa021b918dda7a8118d865749eaec2883e7441ae1147719100b14e91375"
+    "version": "4.20.1",
+    "url": "https://github.com/jesec/flood/archive/47bd7d30e0586ff7586da941fbeff7b836af1df3.tar.gz",
+    "sha256": "b56ffe18a7f6ac2cb32deed33deec06a149d5dcb07dd91e6f6fc5efc45277216"
   }
 }
